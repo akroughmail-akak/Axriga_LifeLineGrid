@@ -1,0 +1,320 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222 47% 11%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+
+    --primary: 221 83% 53%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 222 47% 11%;
+
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 210 40% 96%;
+    --accent-foreground: 222 47% 11%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 221 83% 53%;
+
+    --radius: 0.75rem;
+
+    /* LifeLink Grid Custom Tokens */
+    --emergency: 0 72% 51%;
+    --emergency-foreground: 0 0% 100%;
+    --emergency-glow: 0 72% 51%;
+    
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+    --success-glow: 142 71% 45%;
+    
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+    --warning-glow: 38 92% 50%;
+    
+    --info: 199 89% 48%;
+    --info-foreground: 0 0% 100%;
+    
+    --medical: 0 0% 100%;
+    --medical-foreground: 222 47% 11%;
+    
+    --sidebar-background: 222 47% 11%;
+    --sidebar-foreground: 210 40% 98%;
+    --sidebar-primary: 221 83% 53%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 215 28% 17%;
+    --sidebar-accent-foreground: 210 40% 98%;
+    --sidebar-border: 215 28% 17%;
+    --sidebar-ring: 221 83% 53%;
+    
+    /* Gradients */
+    --gradient-emergency: linear-gradient(135deg, hsl(0 72% 51%), hsl(0 62% 41%));
+    --gradient-success: linear-gradient(135deg, hsl(142 71% 45%), hsl(142 61% 35%));
+    --gradient-primary: linear-gradient(135deg, hsl(221 83% 53%), hsl(221 73% 43%));
+    
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-fast: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    --background: 222 47% 11%;
+    --foreground: 210 40% 98%;
+
+    --card: 215 28% 17%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 215 28% 17%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 221 83% 53%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 215 28% 17%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 215 28% 17%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 215 28% 17%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 215 28% 17%;
+    --input: 215 28% 17%;
+    --ring: 221 83% 53%;
+    
+    --medical: 215 28% 17%;
+    --medical-foreground: 210 40% 98%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold tracking-tight;
+  }
+}
+
+@layer utilities {
+  .text-gradient-emergency {
+    background: var(--gradient-emergency);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  
+  .text-gradient-success {
+    background: var(--gradient-success);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  
+  .bg-gradient-emergency {
+    background: var(--gradient-emergency);
+  }
+  
+  .bg-gradient-success {
+    background: var(--gradient-success);
+  }
+  
+  .bg-gradient-primary {
+    background: var(--gradient-primary);
+  }
+  
+  .glass {
+    background: hsl(var(--card) / 0.8);
+    backdrop-filter: blur(12px);
+    border: 1px solid hsl(var(--border) / 0.5);
+  }
+  
+  .glow-emergency {
+    box-shadow: 0 0 20px hsl(var(--emergency-glow) / 0.3);
+  }
+  
+  .glow-success {
+    box-shadow: 0 0 20px hsl(var(--success-glow) / 0.3);
+  }
+  
+  .animate-pulse-slow {
+    animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+
+  .scanner-beam {
+    animation: scanner-sweep 2.8s ease-in-out infinite alternate;
+  }
+
+  .radius-radar {
+    position: relative;
+    width: clamp(8rem, 16vw, 10rem);
+    aspect-ratio: 1;
+    overflow: hidden;
+    border: 1px solid rgba(34, 255, 91, 0.75);
+    border-radius: 50%;
+    background: #001307;
+    box-shadow: inset 0 0 1.5rem rgba(34, 255, 91, 0.15), 0 0 0.75rem rgba(34, 255, 91, 0.2);
+  }
+
+  .radius-radar-ring {
+    position: absolute;
+    border: 1px solid rgba(34, 255, 91, 0.38);
+    border-radius: 50%;
+  }
+
+  .radius-radar-ring-outer {
+    inset: 12%;
+  }
+
+  .radius-radar-ring-middle {
+    inset: 29%;
+  }
+
+  .radius-radar-ring-inner {
+    inset: 46%;
+  }
+
+  .radius-radar-cross {
+    position: absolute;
+    background: rgba(34, 255, 91, 0.25);
+  }
+
+  .radius-radar-cross-horizontal {
+    top: 50%;
+    right: 0;
+    left: 0;
+    height: 1px;
+  }
+
+  .radius-radar-cross-vertical {
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 1px;
+  }
+
+  .radius-radar-sweep {
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background: conic-gradient(from 0deg, transparent 0deg 300deg, rgba(34, 255, 91, 0.05) 330deg, rgba(34, 255, 91, 0.6) 360deg);
+    opacity: 0.25;
+  }
+
+  .radius-radar-running .radius-radar-sweep {
+    animation: radius-radar-sweep 3.2s linear infinite;
+    opacity: 1;
+  }
+
+  .radius-radar-contact,
+  .radius-radar-response,
+  .radius-radar-center {
+    position: absolute;
+    z-index: 1;
+    width: 0.4rem;
+    height: 0.4rem;
+    border-radius: 50%;
+    background: #39ff14;
+    box-shadow: 0 0 0.7rem #39ff14;
+  }
+
+  .radius-radar-contact-one {
+    top: 28%;
+    left: 66%;
+  }
+
+  .radius-radar-contact-two {
+    top: 69%;
+    left: 32%;
+  }
+
+  .radius-radar-running .radius-radar-contact-one {
+    animation: radius-radar-blink 1.5s ease-in-out infinite;
+  }
+
+  .radius-radar-running .radius-radar-contact-two {
+    animation: radius-radar-blink 2s ease-in-out infinite 0.4s;
+  }
+
+  .radius-radar-response {
+    top: 45%;
+    left: 71%;
+    width: 0.6rem;
+    height: 0.6rem;
+    background: #fff;
+    box-shadow: 0 0 0.8rem #39ff14, 0 0 1.1rem #39ff14;
+    animation: radius-radar-blink 0.7s ease-in-out infinite;
+  }
+
+  .radius-radar-center {
+    top: 50%;
+    left: 50%;
+    width: 0.55rem;
+    height: 0.55rem;
+    transform: translate(-50%, -50%);
+  }
+
+  @keyframes radius-radar-sweep {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  @keyframes radius-radar-blink {
+    50% {
+      opacity: 0.25;
+    }
+  }
+
+  @keyframes scanner-sweep {
+    from {
+      transform: translateY(0.5rem);
+    }
+
+    to {
+      transform: translateY(13rem);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .scanner-beam {
+      animation: none;
+      transform: translateY(6.75rem);
+    }
+
+    .radius-radar-running .radius-radar-sweep,
+    .radius-radar-contact,
+    .radius-radar-response {
+      animation: none;
+    }
+  }
+}

@@ -1,0 +1,398 @@
+{
+  "attribution": "Public hospital names, location descriptions, and coordinates were sourced from OpenStreetMap contributors (ODbL), accessed 2026-12-16. Four Sundarapuram demo entries retain the project-provided records. Blood-unit values are generated sample data, not live inventory.",
+  "hospitals": [
+    {
+      "id": "fims",
+      "name": "FIMS Hospital",
+      "zone": "South",
+      "area": "Sundarapuram",
+      "address": "Sundarapuram, Coimbatore",
+      "lat": 10.9612,
+      "lng": 76.9648,
+      "units": [2, 4, 5, 1, 8, 2, 4, 3]
+    },
+    {
+      "id": "rajam",
+      "name": "Rajam Hospital",
+      "zone": "South",
+      "area": "Sundarapuram",
+      "address": "Sundarapuram, Coimbatore",
+      "lat": 10.9588,
+      "lng": 76.9671,
+      "units": [7, 3, 2, 0, 6, 5, 2, 8]
+    },
+    {
+      "id": "nrp",
+      "name": "NRP Hospital",
+      "zone": "South",
+      "area": "Sundarapuram",
+      "address": "Sundarapuram, Coimbatore",
+      "lat": 10.9601,
+      "lng": 76.9629,
+      "units": [12, 8, 10, 7, 2, 9, 8, 6]
+    },
+    {
+      "id": "abirami",
+      "name": "Abirami Hospital",
+      "zone": "South",
+      "area": "Sundarapuram",
+      "address": "Sundarapuram, Coimbatore",
+      "lat": 10.9574,
+      "lng": 76.9655,
+      "units": [5, 0, 7, 4, 11, 3, 4, 9]
+    },
+    {
+      "id": "karpagam",
+      "name": "Karpagam Medical College & Hospital",
+      "zone": "South",
+      "area": "Othakkalmandapam",
+      "address": "Karpagam College Road, Othakkalmandapam, Coimbatore 641032",
+      "lat": 10.8840061,
+      "lng": 77.0066035,
+      "units": [3, 6, 4, 2, 7, 1, 5, 4]
+    },
+    {
+      "id": "kg",
+      "name": "K. G. Hospital",
+      "zone": "Central",
+      "area": "Gopalapuram",
+      "address": "Arts College Road, Gopalapuram, Coimbatore 641018",
+      "lat": 11.0004227,
+      "lng": 76.9715023,
+      "units": [8, 5, 6, 3, 9, 4, 2, 6]
+    },
+    {
+      "id": "cmch",
+      "name": "Coimbatore Medical College Hospital",
+      "zone": "Central",
+      "area": "Gopalapuram",
+      "address": "Tiruchi Road, Ward 73, Coimbatore 641002",
+      "lat": 10.9964193,
+      "lng": 76.970196
+    },
+    {
+      "id": "kongunad",
+      "name": "Kongunad Hospital",
+      "zone": "Central",
+      "area": "Gandhipuram",
+      "address": "Cross Cut Road, Gandhipuram, Coimbatore 641012",
+      "lat": 11.018058,
+      "lng": 76.9604883
+    },
+    {
+      "id": "jeevan-clinic",
+      "name": "Jeevan Clinic and Hospital",
+      "zone": "Central",
+      "area": "Gandhipuram",
+      "address": "5th Street, Gandhipuram, Coimbatore 641001",
+      "lat": 11.0199321,
+      "lng": 76.9670489
+    },
+    {
+      "id": "sri-ramakrishna",
+      "name": "Sri Ramakrishna Hospital",
+      "zone": "Central",
+      "area": "Siddhapudur",
+      "address": "395, Sarojini Naidu Road, Siddhapudur, Coimbatore 641044",
+      "lat": 11.0236666,
+      "lng": 76.9765146
+    },
+    {
+      "id": "bragathi",
+      "name": "Bragathi Hospital",
+      "zone": "Central",
+      "area": "Siddhapudur",
+      "address": "336, 100 Feet Road, Siddhapudur, Coimbatore 641044",
+      "lat": 11.0215955,
+      "lng": 76.9770874
+    },
+    {
+      "id": "nithya",
+      "name": "Nithya Hospital",
+      "zone": "Central",
+      "area": "Siddhapudur",
+      "address": "6th Street Extension, Ward 52, Coimbatore 641001",
+      "lat": 11.0210659,
+      "lng": 76.9665457
+    },
+    {
+      "id": "immaculate-conception",
+      "name": "Immaculate Conception Convent Hospital",
+      "zone": "Central",
+      "area": "Ukkadam",
+      "address": "Big Bazaar Street, Five Corner, Ukkadam, Coimbatore 641001",
+      "lat": 10.9943683,
+      "lng": 76.9642074
+    },
+    {
+      "id": "shree-puliakulam",
+      "name": "Shree Hospital",
+      "zone": "Central",
+      "area": "Puliakulam",
+      "address": "Puliyakulam Road, Puliakulam, Coimbatore 641045",
+      "lat": 11.0064832,
+      "lng": 76.9914482
+    },
+    {
+      "id": "psg",
+      "name": "PSG Hospital",
+      "zone": "East",
+      "area": "Peelamedu",
+      "address": "Avinashi Road, Peelamedu, Coimbatore 641004",
+      "lat": 11.0187516,
+      "lng": 77.0070134
+    },
+    {
+      "id": "esi",
+      "name": "ESI Hospital",
+      "zone": "East",
+      "area": "Uppilipalayam",
+      "address": "Kamarajar Road, Uppilipalayam, Coimbatore 641015",
+      "lat": 11.0092807,
+      "lng": 77.0240486
+    },
+    {
+      "id": "srinivas",
+      "name": "Srinivas Hospital",
+      "zone": "East",
+      "area": "Uppilipalayam",
+      "address": "Kamarajar Road, Uppilipalayam, Coimbatore 641015",
+      "lat": 11.013248,
+      "lng": 77.0192485
+    },
+    {
+      "id": "vela",
+      "name": "Vela Hospital",
+      "zone": "East",
+      "area": "Uppilipalayam",
+      "address": "Kamarajar Road, Uppilipalayam, Singanallur, Coimbatore 641015",
+      "lat": 11.0017355,
+      "lng": 77.0301054
+    },
+    {
+      "id": "singanallur-government",
+      "name": "Singanallur Government Hospital",
+      "zone": "East",
+      "area": "Singanallur",
+      "address": "Tiruchi Road, Singanallur, Coimbatore 641005",
+      "lat": 11.0011,
+      "lng": 77.033733
+    },
+    {
+      "id": "vgm",
+      "name": "VGM Hospital",
+      "zone": "East",
+      "area": "Singanallur",
+      "address": "Tiruchi Road, Sowripalayam, Singanallur, Coimbatore 641020",
+      "lat": 10.9986666,
+      "lng": 77.0143291
+    },
+    {
+      "id": "gem",
+      "name": "Gem Hospital",
+      "zone": "East",
+      "area": "Krishnaswamy Nagar",
+      "address": "Puliyakulam Road, Krishnaswamy Nagar, Coimbatore 641045",
+      "lat": 10.9997016,
+      "lng": 76.9954297
+    },
+    {
+      "id": "deepam",
+      "name": "Deepam Hospital",
+      "zone": "East",
+      "area": "Krishnaswamy Nagar",
+      "address": "Tiruchi Road, Ramanathapuram, Coimbatore 641045",
+      "lat": 10.996524,
+      "lng": 77.0039273
+    },
+    {
+      "id": "hindusthan",
+      "name": "Hindusthan Hospital",
+      "zone": "East",
+      "area": "Krishnaswamy Nagar",
+      "address": "B K Chetty Street, Coimbatore 641028",
+      "lat": 11.019682,
+      "lng": 76.9947731
+    },
+    {
+      "id": "ganga",
+      "name": "Ganga Hospital",
+      "zone": "West",
+      "area": "Saibaba Colony",
+      "address": "Mettupalayam Road, Saibaba Colony, Coimbatore 641011",
+      "lat": 11.0261364,
+      "lng": 76.9524869
+    },
+    {
+      "id": "devi",
+      "name": "Devi Hospital",
+      "zone": "West",
+      "area": "Saibaba Colony",
+      "address": "NSR Road, Saibaba Colony, Coimbatore 641011",
+      "lat": 11.0253792,
+      "lng": 76.9381035
+    },
+    {
+      "id": "sabari",
+      "name": "Sabari Hospital",
+      "zone": "West",
+      "area": "Saibaba Colony",
+      "address": "NSR Road, Saibaba Colony, Coimbatore 641011",
+      "lat": 11.0254441,
+      "lng": 76.939724
+    },
+    {
+      "id": "rasi",
+      "name": "Rasi Hospital",
+      "zone": "West",
+      "area": "RS Puram",
+      "address": "Diwan Bahadur Road, RS Puram, Coimbatore 641002",
+      "lat": 11.0097731,
+      "lng": 76.9503293
+    },
+    {
+      "id": "shanmuga-rs-puram",
+      "name": "Shanmuga Hospital",
+      "zone": "West",
+      "area": "RS Puram",
+      "address": "Arunachalam Street, RS Puram, Coimbatore 641002",
+      "lat": 11.0029,
+      "lng": 76.948869
+    },
+    {
+      "id": "dr-k-shitra",
+      "name": "Dr. K Shitra Hospital",
+      "zone": "West",
+      "area": "RS Puram",
+      "address": "Mettupalayam Road, RS Puram, Coimbatore 641041",
+      "lat": 11.0052314,
+      "lng": 76.9555303
+    },
+    {
+      "id": "mouthi-vadavalli",
+      "name": "Mouthi Hospital Vadavalli",
+      "zone": "West",
+      "area": "Vadavalli",
+      "address": "Periyar Nagar Third Street, Vadavalli, Coimbatore 641041",
+      "lat": 11.0291808,
+      "lng": 76.9019419
+    },
+    {
+      "id": "sree-subiksha",
+      "name": "Sree Subiksha Hospital",
+      "zone": "West",
+      "area": "Vadavalli",
+      "address": "Maruthamalai Road, Navavur Pirivu, Coimbatore 641041",
+      "lat": 11.0287,
+      "lng": 76.897449
+    },
+    {
+      "id": "jm-edayarpalayam",
+      "name": "J. M. Hospital",
+      "zone": "West",
+      "area": "Edayarpalayam",
+      "address": "Thadagam Road, Edayarpalayam, Coimbatore 641025",
+      "lat": 11.04984,
+      "lng": 76.918862
+    },
+    {
+      "id": "sumith",
+      "name": "Sumith Hospital",
+      "zone": "West",
+      "area": "Edayarpalayam",
+      "address": "Kaundampalayam-Vadavalli-Onappalayam Road, Coimbatore 641025",
+      "lat": 11.0387262,
+      "lng": 76.9228367
+    },
+    {
+      "id": "dr-padmavathy",
+      "name": "Dr K Padmavathy Hospital",
+      "zone": "West",
+      "area": "Vadakovai",
+      "address": "Shanmuga Theatre Road, Vadakovai, Coimbatore 641030",
+      "lat": 11.0081878,
+      "lng": 76.9578948
+    },
+    {
+      "id": "railway-podanur",
+      "name": "Railway Sub-Divisional Hospital",
+      "zone": "South",
+      "area": "Podanur",
+      "address": "Podanur Road, Podanur, Coimbatore 641023",
+      "lat": 10.9575741,
+      "lng": 76.9864456
+    },
+    {
+      "id": "abinand",
+      "name": "Abinand Hospital",
+      "zone": "South",
+      "area": "Podanur",
+      "address": "NH948, Podanur, Coimbatore 641024",
+      "lat": 10.9542835,
+      "lng": 76.9730864
+    },
+    {
+      "id": "st-marys-podanur",
+      "name": "St. Marys Hospital",
+      "zone": "South",
+      "area": "Podanur",
+      "address": "Podanur Road, Podanur, Coimbatore 641023",
+      "lat": 10.9625685,
+      "lng": 76.9865671
+    },
+    {
+      "id": "sangeetha-kuniyamuthur",
+      "name": "Sangeetha Hospital",
+      "zone": "South",
+      "area": "Kuniyamuthur",
+      "address": "Palghat Road, Kuniyamuthur, Coimbatore 641008",
+      "lat": 10.963603,
+      "lng": 76.9563907
+    },
+    {
+      "id": "sri-meenakshi-kuniyamuthur",
+      "name": "Sri Meenakshi Hospital",
+      "zone": "South",
+      "area": "Kuniyamuthur",
+      "address": "Palghat Road, Kuniyamuthur, Coimbatore 641008",
+      "lat": 10.9567349,
+      "lng": 76.9544328
+    },
+    {
+      "id": "ij-hospital",
+      "name": "I. J. Hospital",
+      "zone": "South",
+      "area": "Kuniyamuthur",
+      "address": "Kumaran Street, Kuniyamuthur, Coimbatore 641008",
+      "lat": 10.95365,
+      "lng": 76.955989
+    },
+    {
+      "id": "revathi-selvapuram",
+      "name": "Revathi Hospital",
+      "zone": "South",
+      "area": "Perur",
+      "address": "Coimbatore-Siruvani Road, Selvapuram, Coimbatore 641026",
+      "lat": 10.9882483,
+      "lng": 76.9400963
+    },
+    {
+      "id": "vennila",
+      "name": "Vennila Hospital",
+      "zone": "South",
+      "area": "Perur",
+      "address": "Ramamurthy Road, Perur, Coimbatore 641026",
+      "lat": 10.9901191,
+      "lng": 76.9421502
+    },
+    {
+      "id": "telugupalayam",
+      "name": "Telugupalayam Hospital",
+      "zone": "South",
+      "area": "Perur",
+      "address": "Coimbatore-Siruvani Road, Perur, Coimbatore 641026",
+      "lat": 10.9842757,
+      "lng": 76.9297655
+    }
+  ]
+}

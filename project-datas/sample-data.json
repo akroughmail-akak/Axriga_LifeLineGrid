@@ -1,0 +1,72 @@
+{
+  "auditLogs": [
+    {
+      "id": "seed-alert-1",
+      "action": "alert_sent",
+      "blood_type": "A+",
+      "hospital": "FIMS Hospital",
+      "alert_id": "DEMO-001",
+      "performed_at": "2026-12-16T04:30:00.000Z"
+    },
+    {
+      "id": "seed-alert-2",
+      "action": "alert_sent",
+      "blood_type": "O-",
+      "hospital": "Rajam Hospital",
+      "alert_id": "DEMO-002",
+      "performed_at": "2026-12-16T04:00:00.000Z"
+    },
+    {
+      "id": "seed-alert-3",
+      "action": "alert_sent",
+      "blood_type": "B-",
+      "hospital": "NRP Hospital",
+      "alert_id": "DEMO-003",
+      "performed_at": "2026-12-16T03:30:00.000Z"
+    },
+    {
+      "id": "seed-alert-4",
+      "action": "alert_sent",
+      "blood_type": "AB+",
+      "hospital": "Abirami Hospital",
+      "alert_id": "DEMO-004",
+      "performed_at": "2026-12-16T03:00:00.000Z"
+    }
+  ],
+  "responses": [
+    {
+      "id": "seed-response-1",
+      "alert_id": "DEMO-001",
+      "donor_id": "STU-0001",
+      "status": "accepted",
+      "response_time_seconds": 62,
+      "distance_km": 1.24
+    },
+    {
+      "id": "seed-response-2",
+      "alert_id": "DEMO-002",
+      "donor_id": "STU-0002",
+      "status": "accepted",
+      "response_time_seconds": 94,
+      "distance_km": 1.02
+    },
+    {
+      "id": "seed-response-3",
+      "alert_id": "DEMO-003",
+      "donor_id": "STU-0003",
+      "status": "pending",
+      "response_time_seconds": 0,
+      "distance_km": 1.11
+    },
+    {
+      "id": "seed-response-4",
+      "alert_id": "DEMO-004",
+      "donor_id": "STU-0004",
+      "status": "pending",
+      "response_time_seconds": 0,
+      "distance_km": 0.83
+    }
+  ],
+  "emergencies": [],
+  "transferRequests": []
+}
