@@ -28,6 +28,18 @@ On the first launch, open `http://127.0.0.1:8080/auth` and create the initial ad
 
 Use **Sign up** to create a Hospital account for NRP, FIMS, or Abirami Hospital, or a Donor account linked to an existing verified demo donor ID (for example `STU-0001`). A hospital account is restricted to that hospital's inventory and transfer requests. A donor account sees only its linked donor profile and alerts and can accept or decline its own requests. The server enforces these restrictions; navigation visibility is not the security boundary.
 
+### Open a role-based workspace
+
+Go to `/auth`, choose the account role, and sign in with the credentials created for that account. The navigation menu shows the pages available to the signed-in role:
+
+- **Admin:** create the first administrator on the initial launch, then sign in to access the dashboard and system pages.
+- **Hospital:** sign up for NRP, FIMS, or Abirami Hospital. Sign in to open that hospital's portal, Emergency page, and donor register.
+- **College:** sign up with the college name and district. Sign in with the college account name and password to access Blood Request, Donar Student, and Older History.
+- **Student:** sign up with the student and college details. Use the generated student ID and password to sign in and open Blood Required or Blood Passport.
+- **Donor:** link the account to a registered donor ID. Sign in with that donor ID and password to open Donor Inbox or Blood Passport.
+
+Passwords belong to individual accounts. Create them through sign-up or share them privately; do not commit password lists or credentials to this repository.
+
 Community donors can register at `/register-donor`. They select a hospital roster, submit a government, college, or work proof ID, and receive a sequential `Comn_donar_01`-style ID. The selected hospital must verify the proof before alerts are enabled. Hospital staff can register people attending that hospital from `/hospital/<hospital-id>/donor-register`; those registrations receive sequential `Hos_donar_0001`-style IDs.
 
 Each browser tab stores its bearer session in that tab's `sessionStorage`, so separate tabs can sign in as different roles on the same laptop. Sessions expire after 12 hours. This is local-demo authentication; do not expose the app publicly or use it for real patient care.
