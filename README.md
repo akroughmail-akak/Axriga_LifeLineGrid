@@ -66,3 +66,24 @@ Sample records are stored in `project-datas/`; the app seeds them into PostgreSQ
 npm run build
 npm run lint
 ```
+
+
+**Roles and Password to Access : **
+
+Admin	Admin → Sign In → Email	axriga_admina@gmail.com	Axriga_admina@2026
+NRP Hospital	Hospital → Sign In → Email	nrp_nrp@gmail.com	nrp_nrp@2026
+FIMS Hospital	Hospital → Sign In → Email	fims_fims@gmail.com	fims_fims@2026
+Abirami Hospital	Hospital → Sign In → Email	abirami_abirami@gmail.com	abirami_abirami@2026
+Rathinam College	College → Sign In → College account name	Rathinam Admin	Rathinam@2026
+Karpagam College	College → Sign In → College account name	Karpagam Admin	Karpagam@2026
+Hindusthan College	College → Sign In → College account name	Hindusthan Admin	Hindusthan@2026
+SNS College	College → Sign In → College account name	SNS Admin	SNSCollege@2026
+Christ King College	College → Sign In → College account name	Christ King Admin	ChristKing@2026
+Student	Student → Sign In → Student ID	STU-1001	Student@2026
+Demo Donor	Donor/Common Donar sign-in → Donor ID	STU-0001	Student@2026
+Community/Common Donor	Donor/Common Donar sign-in → Registered donor ID	Comn_donar_01	Akshay Kumar@2026
+Ambulance Driver	Ambulance Driver → Sign In → Email	ambulance_driver@lifelink.local	RolePass@2026
+Traffic Officer	Traffic Officer → Sign In → Email	traffic_officer@lifelink.local	RolePass@2026
+
+
+
